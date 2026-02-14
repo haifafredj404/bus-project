@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, ;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+header {
+    background-color: #0078d7;
+    color: white;
+    padding: 10px 10px;
+    text-align: center;
+}
+main {
+    padding: 200px;
+    background-image: url('bus.jpg');
+    height: 300px;
+}
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 700px;
+    margin-left: 250px;
+    margin-top: -110px;
+}
+.section h2 {
+    color: #0078d7;
+}
+input, select, textarea, button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+button {
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #005fa1;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #0078d7;
+    color: white;
+}
+
+#trajet{
+    height: 400px;
+    padding-top: 30px;
+    padding: 10px;
+}
+
+/* Navigation styles */
+nav ul {
+    list-style: none;
+    padding-left: 700px;
+    margin: 20px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    background-color: #fddde1;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #fcc2c3;
+}
+#acc{
+    width: 30px;
+    height: 30px;
+    border-radius: 20%;
+
+}
+#comm{
+    width: 30px;
+}
+
+  footer {
+    text-align: center;
+    padding: 1em;
+    background: #007BFF;
+    color: white;
+  }
+
+  #map {
+    height: 370px; /* Hauteur de la carte */
+    width: 70%; /* Largeur de la carte */
+    border: 2px solid #333; /* Bordure pour un meilleur rendu */
+    border-radius: 10px; /* Coins arrondis */
+    margin-right: 80px;
+    left: 222px;
+}

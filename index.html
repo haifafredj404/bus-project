@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Bus </title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        
+        <h1>Smart Bus Platform</h1>
+        <p>Connectez les passagers et les chauffeurs en toute simplicité</p>
+        <nav>
+            
+            <ul>
+                <table style="border-collapse: collapse; border: none;">
+                    <tr>
+                        <td style="border: none;" id="ac"><a href="index.html"> <img src="acc.png" alt="Accueil" id="acc"></a></td>
+                        <td style="border: none;" id="comm"><li><a href="communication.html">Communication</a></li></td>
+                        <td style="border: none;" id="comm"><li><a href="horaires.html">Horaires</a></li></td>
+                    </tr>
+                </table>
+            </ul>
+            
+        </nav>
+    </header>
+    <main>
+        <!-- Section de réservation -->
+        <div class="section" id="trajet">
+            <h2>Réservez un trajet</h2>
+            <form>
+                <label for="departure">Lieu de départ :</label>
+                <input type="text" id="departure" placeholder="Entrez le lieu de départ">
+
+                <label for="destination">Destination :</label>
+                <input type="text" id="destination" placeholder="Entrez votre destination">
+
+                <label for="date">Date du trajet :</label>
+                <input type="date" id="date">
+
+                <label for="time">Heure :</label>
+                <input type="time" id="time">
+
+                <button type="submit">Réserver</button>
+            </form>
+        </div>
+  
+    </main>
+    <footer>
+        <p>© 2024 SmartBus. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

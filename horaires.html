@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Bus </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+
+
+</head>
+<body>
+    <header>
+        
+        <h1>Smart Bus Platform</h1>
+        <p>Connectez les passagers et les chauffeurs en toute simplicité</p>
+        <nav>
+            
+            <ul>
+                <table style="border-collapse: collapse; border: none;">
+                    <tr>
+                        <td style="border: none;" id="ac"><a href="index.html"> <img src="acc.png" alt="Accueil" id="acc"></a></td>
+                        <td style="border: none;" id="comm"><li><a href="communication.html">Communication</a></li></td>
+                        <td style="border: none;" id="comm"><li><a href="horaires.html">Horaires</a></li></td>
+                    </tr>
+                </table>
+            </ul>
+            
+        </nav>
+    </header>
+    <main>
+        <div class="section">
+            <h2>Horaires des bus</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bus</th>
+                        <th>Départ</th>
+                        <th>Destination</th>
+                        <th>Heure</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bus 1</td>
+                        <td>Centre-ville</td>
+                        <td>Aéroport</td>
+                        <td>08:00</td>
+                    </tr>
+                    <tr>
+                        <td>Bus 2</td>
+                        <td>Gare</td>
+                        <td>Université</td>
+                        <td>09:30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div id="map"></div>
+        
+    </main>
+    <footer>
+        <p>© 2024 SmartBus. Tous droits réservés.</p>
+    </footer>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
